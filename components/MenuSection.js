@@ -15,8 +15,8 @@ export default function MenuSection() {
   return (
     <section id="menu" className="section menu-section" data-reveal>
       <div className="section-heading section-heading-left">
-        <p className="eyebrow eyebrow-no-marker">IZVOLITE, BIRAJTE BAKLAVE I URMAŠICE</p>
-        <h2>Koja situacija je danas vaša?</h2>
+        <p className="eyebrow eyebrow-no-marker">Domaće baklave i urmašice</p>
+        <h2>Izvolite, birajte</h2>
         <details id="ingredients" className="menu-details menu-details-intro">
           <summary>Kako pripremamo naše slatkiše?</summary>
           <p>

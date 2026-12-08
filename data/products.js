@@ -1,7 +1,7 @@
 export const menuCategories = [
   {
     id: "slava",
-    tabLabel: "Slava i gosti",
+    tabLabel: "Za slavu i okupljanja",
     label: "Slavim slavu i imam goste",
     title: "Zablistajte kao domaćica ili domaćin",
     description:
@@ -9,13 +9,13 @@ export const menuCategories = [
     details: [
       "Svaki komad može da bude upakovan u šarenu papirnu korpicu, a svi zajedno u elegantnu kutiju od čvrstog papira.",
       "Baklave su 2x2 cm, a urmašice do 7 cm.",
-      "Dostava je uključena u cenu u okviru crvene linije na mapi.",
+      "Uslovi i cene dostave navedeni su u sekciji Dostava.",
       "Poručite minimum 4 dana ranije, a u periodu velikih slava 7 dana.",
     ],
   },
   {
     id: "svaki-dan",
-    tabLabel: "Slatki predah",
+    tabLabel: "Vaš slatki predah",
     label: "Želim da zasladim dan",
     title: "Zaslužujete vrhunski kvalitet svaki dan",
     description:
@@ -29,7 +29,7 @@ export const menuCategories = [
   },
   {
     id: "klijenti",
-    tabLabel: "Poslovni pokloni",
+    tabLabel: "Poslovni darovi",
     label: "Želim poslovnim partnerima da zasladim dan",
     intro: [
       "Cene su okvirne.",
@@ -52,6 +52,7 @@ export const menuCategories = [
     intro: [
       "Cene su okvirne.",
       "Ovde odaberite, a mi vam se javljamo za dekoraciju i konačnu cenu.",
+      "Minimalna količina za poručivanje je 25 komada.",
     ],
     title: "Kada gosti ulepšaju i uveličaju vaš važan događaj",
     description:
@@ -59,7 +60,6 @@ export const menuCategories = [
     details: [
       "Moguće je zakačiti i poruku sa tekstom po vašem izboru ili našoj preporuci.",
       "Cene se kreću od 105 rsd za upakovanu urmašicu, bez dodatnih sadržaja.",
-      "Minimalna količina je 20 poklon zahvalnica.",
       "Poručite 7 dana ranije, a za veće količine i u periodu slava minimum mesec dana ranije.",
     ],
   },
@@ -81,6 +81,14 @@ export const menuCategories = [
       {
         src: "/assets/img/menu/poklon_dragoj%20osobi/IMG_2523.webp",
         alt: "Otvorena poklon kutija sa baklavama, plavom mašnom i ukrasima",
+      },
+      {
+        src: "/assets/img/menu/poklon_dragoj%20osobi/poklon_foto_1.webp",
+        alt: "Primer poklona za dragu osobu",
+      },
+      {
+        src: "/assets/img/menu/poklon_dragoj%20osobi/poklon_foto_3.JPEG",
+        alt: "Još jedan primer poklona za dragu osobu",
       },
     ],
     tabLabel: "Poklon dragoj osobi",

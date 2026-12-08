@@ -106,6 +106,11 @@ export default function TestimonialsSection() {
           {String(reviews.length).padStart(2, "0")}
         </p>
       </div>
+      <div className="actions">
+        <a className="button" href="#menu">
+          Poručite ovde, probajte i vi
+        </a>
+      </div>
     </section>
   );
 }

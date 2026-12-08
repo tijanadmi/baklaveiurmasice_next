@@ -119,13 +119,13 @@ const slatkiPredahUrmasiceImages = {
 const poslovniPokloniImageRoot = "/assets/img/menu/poslovni_partneri";
 
 const poslovniPokloniPosniImages = {
-  4: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"].map(
+  4: ["2.jpg", "3.jpg", "4.jpg"].map(
     (file) => `${poslovniPokloniImageRoot}/poslovni_pokloni_mala_paznja_4_kom/${file}`
   ),
-  9: ["1.jpg", "2.jpg", "3.jpg", "4.jpg"].map(
+  9: ["2.jpg", "3.jpg", "4.jpg"].map(
     (file) => `${poslovniPokloniImageRoot}/poslovni_pokloni_paznja_9_kom/${file}`
   ),
-  16: ["1.jpg", "2.JPG", "3.jpg", "4.JPG", "5.JPG"].map(
+  16: ["2.JPG", "3.jpg", "4.JPG", "5.JPG"].map(
     (file) => `${poslovniPokloniImageRoot}/poslovni_pokloni_o_divno_16_kom/${file}`
   ),
 };
@@ -153,7 +153,16 @@ const clientSizes = [
   { value: "16", label: "O, divno 16", amountLabel: "16 komada" },
 ];
 
-function createThankYouProduct({ kind, image, pairImage }) {
+const thankYouImageRoot = "/assets/img/menu/poklon_zahvalnice";
+const thankYouBaklavaImages = ["baklava", "baklava2", "baklava3"].map(
+  (name) => `${thankYouImageRoot}/zahvalnice_${name}.jpg`
+);
+const thankYouUrmasiceImages = ["urmasica", "urmasica2"].map(
+  (name) => `${thankYouImageRoot}/zahvalnice_${name}.jpg`
+);
+const thankYouMixedImage = `${thankYouImageRoot}/zahvalnice_bklv_urms.jpg`;
+
+function createThankYouProduct({ kind }) {
   const isMrsni = kind === "mrsni";
   const choices = isMrsni
     ? [...baklavaChoices, { value: "urmasice", label: "Urmašice" }]
@@ -161,18 +170,20 @@ function createThankYouProduct({ kind, image, pairImage }) {
   const variants = [];
 
   for (const first of choices) {
+    const firstIsUrmasice = first.value === "urmasice";
+    const singleImages = firstIsUrmasice ? thankYouUrmasiceImages : thankYouBaklavaImages;
+
     variants.push({
       id: `${first.value}-hvala-1`,
       options: { prviUkus: first.value, pakovanje: "hvala-1" },
       name: kind === "posni" ? "Posni program" : "Mrsni program",
       amountLabel: "Hvala 1",
-      image,
+      images: singleImages,
       selectionLabel: `${first.label} · Hvala 1`,
       price: first.value === "urmasice" ? 90 : 140,
     });
 
     for (const second of choices) {
-      const firstIsUrmasice = first.value === "urmasice";
       const secondIsUrmasice = second.value === "urmasice";
 
       variants.push({
@@ -184,7 +195,7 @@ function createThankYouProduct({ kind, image, pairImage }) {
         },
         name: kind === "posni" ? "Posni program" : "Mrsni program",
         amountLabel: "Hvala vam 2",
-        image: pairImage,
+        images: firstIsUrmasice === secondIsUrmasice ? singleImages : [thankYouMixedImage],
         selectionLabel: `${first.label} + ${second.label} · Hvala vam 2`,
         price:
           firstIsUrmasice && secondIsUrmasice
@@ -201,7 +212,7 @@ function createThankYouProduct({ kind, image, pairImage }) {
   return {
     id: `pokloni-${kind}`,
     name: kind === "posni" ? "Posni program" : "Mrsni program",
-    image,
+    image: thankYouBaklavaImages[0],
     imageLayout: "portrait",
     optionGroups: [
       { id: "prviUkus", label: "Prvi ukus", choices, column: "left" },
@@ -335,18 +346,8 @@ export const products = {
     }),
   ],
   pokloni: [
-    createThankYouProduct({
-      kind: "posni",
-      image: "/assets/img/menu/poklon_zahvalnice/poklon_zahvalnice_posni_program.webp",
-      pairImage:
-        "/assets/img/menu/poklon_zahvalnice/poklon_zahvalnice_2kom_posni_program.webp",
-    }),
-    createThankYouProduct({
-      kind: "mrsni",
-      image: "/assets/img/menu/poklon_zahvalnice/poklon_zahvalnice_mrsni_program.webp",
-      pairImage:
-        "/assets/img/menu/poklon_zahvalnice/poklon_zahvalnice_2kom_mrsni_program.webp",
-    }),
+    createThankYouProduct({ kind: "posni" }),
+    createThankYouProduct({ kind: "mrsni" }),
   ],
   "poseban-poklon": [],
 };

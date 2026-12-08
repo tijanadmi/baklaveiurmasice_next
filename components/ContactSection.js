@@ -54,7 +54,7 @@ export default function ContactSection() {
           <p>Tu smo za sva vaša pitanja i dogovor oko porudžbine.</p>
           <a
             className="contact-channel"
-            href="https://www.instagram.com/"
+            href="https://www.instagram.com/baklaveiurmasice/"
             target="_blank"
             rel="noreferrer"
           >
@@ -65,26 +65,40 @@ export default function ContactSection() {
             </svg>
             <span>
               <b>Instagram</b>
-              <small>Pošaljite nam DM</small>
+              <small>Baklaveiurmasice</small>
             </span>
           </a>
-          <a className="contact-channel" href="mailto:info@example.com">
+          <a
+            className="contact-channel"
+            href="https://www.facebook.com/baklaveiurmasice?locale=sr_RS"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 21v-8h3l.5-3H14V8c0-1 .4-1.5 1.5-1.5H18V3h-3c-3 0-4.5 1.7-4.5 5v2H8v3h2.5v8" />
+            </svg>
+            <span>
+              <b>Facebook</b>
+              <small>Baklaveiurmašice</small>
+            </span>
+          </a>
+          <a className="contact-channel" href="mailto:baklaveiurmasice@gmail.com">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <rect x="3" y="5" width="18" height="14" rx="2" />
               <path d="m4 7 8 6 8-6" />
             </svg>
             <span>
               <b>E-mail</b>
-              <small>info@example.com</small>
+              <small>baklaveiurmasice@gmail.com</small>
             </span>
           </a>
-          <a className="contact-channel contact-phone" href="tel:+38164123456">
+          <a className="contact-channel contact-phone" href="tel:+381611472600">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M6.6 3.5 9 3c.8-.2 1.6.3 1.9 1l1 3c.2.7 0 1.4-.6 1.8l-1.6 1.1a14 14 0 0 0 4.5 4.5l1.1-1.6c.4-.6 1.1-.8 1.8-.6l3 1c.7.3 1.2 1.1 1 1.9l-.5 2.4c-.2.9-1 1.5-1.9 1.5C10.4 19.5 4.5 13.6 4.5 5.4c0-.9.6-1.7 1.5-1.9Z" />
             </svg>
             <span>
               <b>Telefon</b>
-              <small>+381 64 123 456</small>
+              <small>+381 61 147 26 00</small>
             </span>
           </a>
           <div className="contact-note">
@@ -107,7 +121,7 @@ export default function ContactSection() {
             {...requiredFieldProps}
           />
           <button className="button" type="submit" disabled={status === "sending"}>
-            {status === "sending" ? "Šaljemo..." : "Pošalji poruku"}
+            {status === "sending" ? "Šaljemo..." : "Pošaljite poruku"}
           </button>
           {status === "success" && (
             <p className="form-success">

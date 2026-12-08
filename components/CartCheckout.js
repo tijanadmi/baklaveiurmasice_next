@@ -132,10 +132,10 @@ export default function CartCheckout() {
                 </svg>
                 <h3>Još ništa niste izabrali</h3>
                 <p>
-                  Izaberite proizvode iz menija i ovde će se pojaviti pregled porudžbine.
+                  Izaberite proizvode i ovde će se pojaviti pregled vaše porudžbine.
                 </p>
                 <a href="#menu" className="text-link" onClick={() => setStatus("idle")}>
-                  Idi na meni →
+                  Izvolite, birajte
                 </a>
               </div>
             ) : (

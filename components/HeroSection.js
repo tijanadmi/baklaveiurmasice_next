@@ -16,8 +16,8 @@ const photos = [
     position: "center",
   },
   {
-    src: "/assets/img/hero/hero3.jpg",
-    alt: "Domaće urmašice u sirupu sa kriškama limuna",
+    src: "/assets/img/hero/3.fotka_na_pocetku_sajta.JPG",
+    alt: "Domaće urmašice na tanjiru prelivene sirupom",
     position: "center 58%",
   },
 ];

@@ -97,7 +97,7 @@ export default function About1Section() {
         </blockquote>
 
         <a className="button" href="#menu">
-          Koja situacija je danas vaša?
+          Izvolite, birajte
         </a>
       </div>
     </section>
