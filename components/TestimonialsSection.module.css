@@ -10,7 +10,7 @@
 }
 
 .section h2 {
-  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  font-size: var(--section-heading-size);
   line-height: 1.2;
   font-weight: 600;
   letter-spacing: -0.025em;
@@ -161,7 +161,6 @@
   }
 
   .section h2 {
-    font-size: clamp(1.35rem, 5.4vw, 1.65rem);
     line-height: 1.2;
   }
 

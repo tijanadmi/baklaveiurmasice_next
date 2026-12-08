@@ -40,7 +40,7 @@
 
 .title {
   color: var(--ink);
-  font-size: clamp(2rem, 3.8vw, 3.6rem);
+  font-size: var(--section-heading-size);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.035em;

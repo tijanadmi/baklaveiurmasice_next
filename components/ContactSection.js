@@ -44,7 +44,9 @@ export default function ContactSection() {
     <section id="contact" className="section contact" data-reveal>
       <div className="section-heading section-heading-left">
         <p className="eyebrow eyebrow-no-marker">Kontaktirajte nas</p>
-        <h2>Imate pitanje? Pišite nam.</h2>
+        <h2>
+          Imate pitanje? <span>Pišite nam.</span>
+        </h2>
         <p className="contact-intro">
           Odgovor stiže, a vaši slatki zalogaji su <a href="#menu">ovde</a>.
         </p>

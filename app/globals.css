@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
 
 :root {
+  --section-heading-size: clamp(1.8rem, 4vw, 3.2rem);
   --cream: #fffaf3;
   --paper: #fffdf9;
   --beige: #f1e3d0;
@@ -327,7 +328,7 @@ h3 {
 
 .about-story-header h2 {
   margin: 0 0 18px;
-  font-size: clamp(2rem, 3vw, 2.7rem);
+  font-size: var(--section-heading-size);
   color: var(--brown-dark);
   font-family: "Playfair Display", serif;
   line-height: 1.18;
@@ -532,7 +533,7 @@ h3 {
   padding: 94px 5vw;
 }
 .section-heading h2 {
-  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-size: var(--section-heading-size);
   margin: 0 0 20px;
 }
 .centered {
@@ -802,7 +803,6 @@ h3 {
   scroll-margin-top: 90px;
 }
 .testimonials .section-heading h2 {
-  font-size: clamp(1.7rem, 3vw, 2.5rem);
   margin-bottom: 12px;
 }
 .testimonials .section-heading.centered::after {
@@ -2066,6 +2066,11 @@ nav a:hover::after {
   max-width: 1320px;
   position: relative;
 }
+.delivery-section .section-heading h2 span,
+.contact .section-heading h2 span {
+  color: var(--orange-deep);
+  font-style: italic;
+}
 .delivery-content {
   align-items: stretch;
   display: grid;
@@ -2266,7 +2271,6 @@ nav a:hover::after {
     width: 100%;
   }
   .delivery-section .section-heading h2 {
-    font-size: clamp(1.4rem, 5.6vw, 1.8rem);
     line-height: 1.2;
     margin-bottom: 16px;
   }
