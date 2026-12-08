@@ -2,12 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useCart } from "../context/CartContext";
-import { formatPrice } from "../lib/formatters";
+import { formatDeliveryDate, formatPrice } from "../lib/formatters";
 
 export default function CartCheckout() {
   const { items, itemCount, totalPrice, removeItem, clearCart } = useCart();
   const [status, setStatus] = useState("idle");
   const [error, setError] = useState("");
+  const [deliveryDate, setDeliveryDate] = useState("");
   const successMessageRef = useRef(null);
   const requiredFieldProps = {
     required: true,
@@ -49,6 +50,7 @@ export default function CartCheckout() {
 
       clearCart();
       form.reset();
+      setDeliveryDate("");
       setStatus("success");
     } catch (requestError) {
       setError(requestError.message);
@@ -195,7 +197,14 @@ export default function CartCheckout() {
               </label>
               <label>
                 Željeni datum isporuke
-                <input name="deliveryDate" type="date" {...requiredFieldProps} />
+                <input
+                  name="deliveryDate"
+                  type="date"
+                  value={deliveryDate}
+                  onChange={(event) => setDeliveryDate(event.target.value)}
+                  {...requiredFieldProps}
+                />
+                {deliveryDate && <output>{formatDeliveryDate(deliveryDate)}</output>}
               </label>
               <label>
                 Napomena <small>(opciono)</small>

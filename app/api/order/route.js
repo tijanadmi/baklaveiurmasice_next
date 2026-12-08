@@ -1,5 +1,7 @@
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+import { formatDeliveryDate } from "../../../lib/formatters";
+
 export async function POST(request) {
   try {
     const { customer, items, totalPrice } = await request.json();
@@ -38,10 +40,6 @@ export async function POST(request) {
     }
 
     const formatPrice = (price) => `${Number(price).toLocaleString("sr-RS")} RSD`;
-    const formatDeliveryDate = (date) => {
-      const [year, month, day] = date.split("-");
-      return `${day}.${month}.${year}.`;
-    };
     const orderLines = items
       .map(
         (item) =>
