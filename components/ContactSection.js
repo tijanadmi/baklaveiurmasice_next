@@ -108,14 +108,14 @@ export default function ContactSection() {
           </div>
         </aside>
         <form onSubmit={submitContact}>
-          <input name="name" placeholder="Tvoje ime" {...requiredFieldProps} />
+          <input name="name" placeholder="Vaše ime" {...requiredFieldProps} />
           <input
             type="email"
             name="email"
-            placeholder="Tvoj mejl"
+            placeholder="Vaš mejl"
             {...requiredFieldProps}
           />
-          <input name="subject" placeholder="Predmet" {...requiredFieldProps} />
+          <input name="subject" placeholder="Naslov poruke" {...requiredFieldProps} />
           <textarea
             name="message"
             placeholder="Poruka"

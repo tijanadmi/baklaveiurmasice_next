@@ -290,9 +290,9 @@ export const products = {
       typeChoices: baklavaChoices,
       sizes: dailySizes,
       prices: {
-        orasi: { malac: 1350, tamanica: 1700 },
-        lesnici: { malac: 1350, tamanica: 1700 },
-        pistaci: { malac: 1350, tamanica: 1700 },
+        orasi: { malac: 1460, tamanica: 1800 },
+        lesnici: { malac: 1460, tamanica: 1800 },
+        pistaci: { malac: 1460, tamanica: 1800 },
       },
     }),
     program("svaki-dan", "mrsni", {
@@ -306,10 +306,10 @@ export const products = {
       typeChoices: [...baklavaChoices, { value: "urmasice", label: "Urmašice" }],
       sizes: dailySizes,
       prices: {
-        orasi: { malac: 1450, tamanica: 1800 },
-        lesnici: { malac: 1450, tamanica: 1800 },
-        pistaci: { malac: 1450, tamanica: 1800 },
-        urmasice: { malac: 960, tamanica: 1200 },
+        orasi: { malac: 1540, tamanica: 1900 },
+        lesnici: { malac: 1540, tamanica: 1900 },
+        pistaci: { malac: 1540, tamanica: 1900 },
+        urmasice: { malac: 980, tamanica: 1200 },
       },
     }),
   ],
@@ -324,9 +324,9 @@ export const products = {
       typeChoices: baklavaChoices,
       sizes: clientSizes,
       prices: {
-        orasi: { 4: 420, 9: 1060, 16: 1640 },
-        lesnici: { 4: 420, 9: 1060, 16: 1640 },
-        pistaci: { 4: 420, 9: 1060, 16: 1640 },
+        orasi: { 4: 590, 9: 1190, 16: 1750 },
+        lesnici: { 4: 590, 9: 1190, 16: 1750 },
+        pistaci: { 4: 590, 9: 1190, 16: 1750 },
       },
     }),
     program("klijenti", "mrsni", {
@@ -339,9 +339,9 @@ export const products = {
       typeChoices: baklavaChoices,
       sizes: clientSizes,
       prices: {
-        orasi: { 4: 420, 9: 1060, 16: 1640 },
-        lesnici: { 4: 420, 9: 1060, 16: 1640 },
-        pistaci: { 4: 420, 9: 1060, 16: 1640 },
+        orasi: { 4: 590, 9: 1190, 16: 1750 },
+        lesnici: { 4: 590, 9: 1190, 16: 1750 },
+        pistaci: { 4: 590, 9: 1190, 16: 1750 },
       },
     }),
   ],

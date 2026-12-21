@@ -951,6 +951,7 @@ footer {
   background: linear-gradient(135deg, #2f1d1a 0%, #412922 100%);
   color: #fff7ef;
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
   justify-content: center;
   padding: 30px 5vw;
@@ -961,6 +962,15 @@ footer .footer-brand {
 footer span {
   color: #ddcfbe;
   font-size: 0.9rem;
+}
+footer .footer-credit a {
+  color: var(--gold);
+  font-style: italic;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+footer .footer-credit a:hover {
+  color: #fff7ef;
 }
 @media (max-width: 760px) {
   .site-header {
