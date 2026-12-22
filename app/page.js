@@ -11,6 +11,12 @@ import MenuSection from "../components/MenuSection";
 import ScrollReveal from "../components/ScrollReveal";
 import TestimonialsSection from "../components/TestimonialsSection";
 
+import { siteUrl } from "../lib/site";
+
+export const metadata = {
+  alternates: { canonical: siteUrl },
+};
+
 export default function Home() {
   return (
     <>

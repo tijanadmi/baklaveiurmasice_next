@@ -1,14 +1,19 @@
 import "./globals.css";
 import { CartProvider } from "../context/CartContext";
+import { siteUrl } from "../lib/site";
+
+const title = "Domaće baklave i urmašice u Beogradu";
+const description =
+  "Ručno pravljene baklave i urmašice po porodičnom receptu. Poručite za slavu, kao poklon ili zahvalnicu za goste, uz dostavu u Beogradu ili lično preuzimanje.";
 
 export const metadata = {
-  title: "Baklave i urmašice",
-  description: "Domaće baklave i urmašice, pripremljene po porodičnom receptu.",
-  metadataBase: new URL("https://baklaveurmasice.tdispaces.com"),
+  title,
+  description,
+  metadataBase: new URL(siteUrl),
   openGraph: {
-    title: "Baklave i urmašice",
-    description: "Domaće baklave i urmašice, pripremljene po porodičnom receptu.",
-    url: "/",
+    title,
+    description,
+    url: siteUrl,
     siteName: "Baklave i urmašice",
     locale: "sr_RS",
     type: "website",
@@ -24,8 +29,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Baklave i urmašice",
-    description: "Domaće baklave i urmašice, pripremljene po porodičnom receptu.",
+    title,
+    description,
     images: ["/assets/img/hero/hero-naslovna1-krug.png"],
   },
   icons: {

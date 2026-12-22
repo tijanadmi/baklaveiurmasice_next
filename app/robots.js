@@ -1,9 +1,11 @@
+import { siteUrl } from "../lib/site";
+
 export default function robots() {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://baklaveurmasice.tdispaces.com/sitemap.xml",
+    sitemap: `${siteUrl}sitemap.xml`,
   };
 }
